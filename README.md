@@ -1,5 +1,7 @@
 # OpsFlo AI Developer Intern Assignment
 
+This repository implements a maintenance complaint agent and a retrieval-augmented assistant for maintenance questions.
+
 ## Selected Tasks
 
 - Task 1: Intelligent Maintenance Agent
