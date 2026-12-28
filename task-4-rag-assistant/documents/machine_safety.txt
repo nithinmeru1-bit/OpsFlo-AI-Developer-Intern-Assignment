@@ -1,0 +1,7 @@
+Industrial Machine Safety Instructions
+
+Disconnect power and use lockout-tagout procedures before maintenance.
+Keep loose clothing and tools away from moving components.
+Use personal protective equipment, including gloves and safety glasses.
+Stop equipment immediately if smoke, fire, or a burning smell is observed.
+Report electrical faults to a qualified maintenance technician.

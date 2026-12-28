@@ -1,0 +1,11 @@
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db-journal
+task-1-maintenance-agent/database/*.db
+task-4-rag-assistant/vector_db/maintenance_vectors.json
+task-4-rag-assistant/logs/retrieval_logs.json
+

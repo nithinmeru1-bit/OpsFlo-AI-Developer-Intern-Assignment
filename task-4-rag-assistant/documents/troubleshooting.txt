@@ -1,0 +1,7 @@
+Equipment Troubleshooting Guide
+
+If a conveyor belt vibrates, inspect belt tension and roller alignment.
+If the motor overheats, stop the machine and check ventilation and load.
+If a temperature sensor has no reading, confirm power and inspect sensor connections.
+If a bearing makes unusual noise, inspect lubrication and contamination.
+For sensor calibration, follow the manufacturer's calibration procedure.
